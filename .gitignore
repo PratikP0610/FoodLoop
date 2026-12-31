@@ -1,0 +1,10 @@
+.DS_Store
+__MACOSX/
+*.zip
+*.mov
+*.mp4
+.env
+.env.*
+node_modules/
+.playwright/
+test-results/
